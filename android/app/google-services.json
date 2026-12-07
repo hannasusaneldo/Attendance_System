@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255027080287",
+    "project_id": "physics-attendance-syste-e168d",
+    "storage_bucket": "physics-attendance-syste-e168d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255027080287:android:b5f8f065143f22f188bfea",
+        "android_client_info": {
+          "package_name": "com.example.attendance_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6pHjdlTPGvw-2ONGxjsSJCVYOFzjtc1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
